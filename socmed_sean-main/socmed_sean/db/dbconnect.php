@@ -3,6 +3,6 @@
 $host ="localhost";
 $username = "root";
 $host_pass = "";
-$dbname ="earl_sean";
+$dbname ="db_sean";
 
 $con = new mysqli($host, $username, $host_pass, $dbname);
